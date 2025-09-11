@@ -25,7 +25,9 @@ type KVStore interface {
 
 func CreateStore(config config.Config) KVStore {
 	if config.Store == "rocksdb" {
-		return NewRocksDBKVStore(config.DbPath)
+		// return NewRocksDBKVStore(config.DbPath)
+		logger.Panic("rocksdb is not supported now")
+		return nil
 	} else if config.Store == "mem" {
 		return NewMemKVStore()
 	} else {

@@ -1,0 +1,9 @@
+/home/wanderercircus/Documents/g_ace/august/fresh_again/fix/holipaxos-artifect/omnipaxos-kv-store/replicant/target/release/deps/libtracing_futures-f3c0b5f1934ff708.rmeta: /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-futures-0.2.5/src/lib.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-futures-0.2.5/src/stdlib.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-futures-0.2.5/src/executor/mod.rs
+
+/home/wanderercircus/Documents/g_ace/august/fresh_again/fix/holipaxos-artifect/omnipaxos-kv-store/replicant/target/release/deps/libtracing_futures-f3c0b5f1934ff708.rlib: /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-futures-0.2.5/src/lib.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-futures-0.2.5/src/stdlib.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-futures-0.2.5/src/executor/mod.rs
+
+/home/wanderercircus/Documents/g_ace/august/fresh_again/fix/holipaxos-artifect/omnipaxos-kv-store/replicant/target/release/deps/tracing_futures-f3c0b5f1934ff708.d: /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-futures-0.2.5/src/lib.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-futures-0.2.5/src/stdlib.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-futures-0.2.5/src/executor/mod.rs
+
+/home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-futures-0.2.5/src/lib.rs:
+/home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-futures-0.2.5/src/stdlib.rs:
+/home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-futures-0.2.5/src/executor/mod.rs:

@@ -1,0 +1,9 @@
+/home/wanderercircus/Documents/g_ace/august/fresh_again/fix/holipaxos-artifect/omnipaxos-kv-store/replicant/target/release/deps/libomnipaxos_storage-1ce0fe933d9d50b4.rmeta: /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/omnipaxos_storage-0.2.2/src/lib.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/omnipaxos_storage-0.2.2/src/memory_storage.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/omnipaxos_storage-0.2.2/src/persistent_storage.rs
+
+/home/wanderercircus/Documents/g_ace/august/fresh_again/fix/holipaxos-artifect/omnipaxos-kv-store/replicant/target/release/deps/libomnipaxos_storage-1ce0fe933d9d50b4.rlib: /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/omnipaxos_storage-0.2.2/src/lib.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/omnipaxos_storage-0.2.2/src/memory_storage.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/omnipaxos_storage-0.2.2/src/persistent_storage.rs
+
+/home/wanderercircus/Documents/g_ace/august/fresh_again/fix/holipaxos-artifect/omnipaxos-kv-store/replicant/target/release/deps/omnipaxos_storage-1ce0fe933d9d50b4.d: /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/omnipaxos_storage-0.2.2/src/lib.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/omnipaxos_storage-0.2.2/src/memory_storage.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/omnipaxos_storage-0.2.2/src/persistent_storage.rs
+
+/home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/omnipaxos_storage-0.2.2/src/lib.rs:
+/home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/omnipaxos_storage-0.2.2/src/memory_storage.rs:
+/home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/omnipaxos_storage-0.2.2/src/persistent_storage.rs:

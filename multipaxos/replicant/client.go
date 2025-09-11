@@ -6,6 +6,7 @@ import (
 	pb "github.com/psu-csl/replicated-store/go/multipaxos/comm"
 	"net"
 	"strings"
+	"strconv"
 )
 
 type Client struct {

@@ -1,0 +1,10 @@
+/home/wanderercircus/Documents/g_ace/august/fresh_again/fix/holipaxos-artifect/omnipaxos-kv-store/replicant/target/release/deps/libautocfg-5d335e53fce234a4.rmeta: /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/lib.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/error.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/rustc.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/version.rs
+
+/home/wanderercircus/Documents/g_ace/august/fresh_again/fix/holipaxos-artifect/omnipaxos-kv-store/replicant/target/release/deps/libautocfg-5d335e53fce234a4.rlib: /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/lib.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/error.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/rustc.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/version.rs
+
+/home/wanderercircus/Documents/g_ace/august/fresh_again/fix/holipaxos-artifect/omnipaxos-kv-store/replicant/target/release/deps/autocfg-5d335e53fce234a4.d: /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/lib.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/error.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/rustc.rs /home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/version.rs
+
+/home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/lib.rs:
+/home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/error.rs:
+/home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/rustc.rs:
+/home/wanderercircus/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/autocfg-1.5.0/src/version.rs:
